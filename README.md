@@ -1,133 +1,61 @@
-# Anes Belguet
 
-**Data Analyst | Business Intelligence | Investigative Analytics**
+# Hi, I'm Anes
 
-Sétif, Algeria
+### Data Analytics | Business Intelligence | Data Visualization
 
-I handle accounting and daily administrative operations in my family's wholesale food distribution business, working with invoices, inventory management, customer accounts, and distribution logistics.
+I'm an aspiring Data Analyst based in Algeria, focused on transforming raw data into meaningful insights that support better business decisions.
 
-My interest in data analysis comes from real business challenges, understanding profitability, identifying hidden costs, and improving operational efficiency.
-
-Beyond traditional business analytics, I'm interested in exploring unconventional industries, market dynamics, and human behavior through data.
-
----
+My background includes practical experience in wholesale distribution, inventory management, accounting, and commercial operations.
 
 ## Areas of Interest
 
-- Business Intelligence
-- Sales & Revenue Analysis
+- Business and Sales Analytics
 - Financial Analysis
-- Supply Chain & Inventory Management
-- Market Research
-- Investigative Data Analysis
-- Statistical Analysis
+- Inventory and Supply Chain Analytics
+- Customer Behavior Analysis
+- Business Intelligence
+- Data Cleaning and Reporting
+- Exploratory Data Analysis
+
+## Tools & Technologies
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-107C41?style=for-the-badge)
+
+## Portfolio
+
+Currently building practical data analytics projects focused on real-world business problems.
+
+My projects will cover:
+
+- Data collection and preparation
+- Data cleaning and transformation
+- Exploratory data analysis
+- KPI development
+- Interactive dashboards
+- Business insights and recommendations
+
+## Currently Learning
+
+- Microsoft Power BI
+- Power Query
+- DAX
+- SQL for Data Analysis
+- Python and Pandas
+- Business Intelligence and Reporting
+
+## Professional Objective
+
+My goal is to develop reliable, practical data analytics solutions that help businesses understand their performance, identify problems, and make informed decisions.
+
+I am building my portfolio with a focus on freelance data analytics and business intelligence opportunities.
 
 ---
 
-## Technical Toolkit
+**Location:** Algeria
 
-Currently developing my skills in:
+**GitHub:** [Anes-Data](https://github.com/Anes-Data)
 
-| Category | Technologies |
-|----------|--------------|
-| Programming | Python, SQL |
-| Data Analysis | Pandas, NumPy |
-| Data Visualization | Power BI, Matplotlib |
-| Data Preparation | Excel, Power Query |
-| Business Intelligence | DAX, Data Modeling |
-| Version Control | Git, GitHub |
-
----
-
-## Portfolio Projects
-
-### 01. The Hidden Cost of Distribution
-
-An investigation into the hidden costs of wholesale food distribution and their impact on business profitability.
-
-**Key areas:**
-- Sales performance
-- Gross and net profit analysis
-- Transportation costs
-- Product damage and returns
-- Inventory turnover
-- Distribution efficiency
-
-**Tools:** Excel, SQL, Power BI, DAX
-
-**Status:** Planned
-
----
-
-### 02. The House Always Wins
-
-An analytical investigation into the economics of Nevada's casino industry, focusing on gambling revenue and blackjack performance.
-
-**Key areas:**
-- Revenue analysis
-- Statistical probability
-- Revenue per table
-- Seasonal trends
-- Market performance
-
-**Tools:** Python, Pandas, Power BI
-
-**Status:** Planned
-
----
-
-### 03. The Luxury Watch Economy
-
-Exploring the secondary luxury watch market and the economic factors influencing prices.
-
-**Key areas:**
-- Pricing strategies
-- Supply and demand
-- Brand positioning
-- Market segmentation
-- Price fluctuations
-
-**Tools:** Python, SQL, Power BI
-
-**Status:** Planned
-
----
-
-### 04. The Captagon Economy
-
-An investigative analysis of publicly reported drug seizures and the economic dimensions of illicit markets in the Middle East.
-
-**Key areas:**
-- Historical trends
-- Economic indicators
-- Statistical analysis
-- Data quality and reporting bias
-- Geographical visualization
-
-**Tools:** Python, Pandas, Power BI
-
-**Status:** Planned
-
----
-
-## Analytical Approach
-
-1. Define the business problem.
-2. Collect data from credible sources.
-3. Clean and validate datasets.
-4. Perform exploratory data analysis.
-5. Identify patterns and anomalies.
-6. Build interactive dashboards.
-7. Communicate actionable insights.
-
----
-
-## Professional Philosophy
-
-I believe that understanding the business behind the numbers is just as important as mastering the tools used to analyze them.
-
-My goal is to combine practical business experience with analytical thinking to support better decision-making.
-
----
-
-*Exploring businesses, markets, and unconventional economies through data.*
